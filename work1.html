@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Work 1 — Alice's Portfolio</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header>
+    <p class="subtitle">Individual project / 01</p>
+    <h1>Work 1</h1>
+    <p>A Photoatxis Crawling Sea Turtle</p>
+  </header>
+  <main>
+    <hr>
+    <h2>Purpose</h2>
+    <div class="card flexRowToHorizontal">
+      <img src="images/work1-purpose.jpg"
+        srcset="images/work1-purpose.jpg 1x, images/work1-purpose_2x.jpg 2x"
+        width="360" height="240"
+        alt="Baby sea turtles crawling towards the ocean">
+      <div>
+        <h3>Background</h3>
+        <p>Sea turtles hatch on sandy beaches during night, and crawl towards the ocean during sunrise. They are guided by positive phototaxis; the ocean horizon is much brighter than that of natural lands. This project simulates the behavior of baby sea turtles.</p><br>
+        <hr>
+        <h3>Approach</h3>
+        <p>My robotic turtle detects brightness with light sensors on its Circuit Playground Express, calculates the brightest direction, and crawls towards the light using servo motors. The brighter the light is, the faster crawls faster its servo motors rotate.</p><br>
+      </div>
+    </div>
+
+    <hr>
+    <h2>Process</h2>
+    <div class="flexRowToHorizontal">
+      <div class="card step">
+        <img src="images/work1-step1.jpg"
+             srcset="images/work1-step1.jpg 1x, images/work1-step1_2x.jpg 2x"
+             width="360" height="240"
+             alt="Research done and a full parts list for constructing the robot">
+        <div>
+          <p class="subtitle">01</p>
+          <h3>Researching</h3>
+          <p>Examined exisiting robots of baby sea turtles on the Adafruit Offical Website, specifically the <a href="https://learn.adafruit.com/baby-turtle-makecode">'Baby Turtle Tutorial,'</a> and videos of actual baby sea turtles for inspiration. Created my own design, gathered pieces, and put together a full-parts list.</p>
+        </div>
+      </div>
+      <div class="card step">
+        <img src="images/work1-step2.jpg"
+            srcset="images/work1-step2.jpg 1x, images/work1-step2_2x.jpg 2x"
+            width="360" height="240"
+            alt="A phamplet containing instructions for recreating the robot">
+        <div>
+          <p class="subtitle">02</p>
+          <h3>Assembly</h3>
+          <p>Assembled baby sea turtle, coded its program with Mu Editor, then designed phamplet containing instructions and reflections for anyone who wish to replicate this robot.</p>
+        </div>
+      </div>
+    </div>
+    <hr>
+    <h2>Display</h2>
+    <div class="card display">
+      <video controls>
+        <source src="./media/work1-demo.mp4" type="video/mp4"> 
+        Your browser does not support the video element. 
+      </video>
+      <h3>Work in Progress</h3>
+      <p>I am still working on this project. In the future, I wish to 3D print a body for the baby sea turtle, and add a more advanced sensor to it, so that the turtle could measure distance and respond to hand gestures.</p>
+    </div>
+  </main>
+
+  <footer style="margin-top: 2rem;">
+    <div>
+      <h2>Tools stack</h2>
+      <p>CircuitPython, Adafruit Circuit Playground Express and CRICKET</p>
+      <a href="./index.html">← Return</a>
+    </div>
+  </footer>
+</body>
+</html>

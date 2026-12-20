@@ -1,0 +1,217 @@
+@font-face {
+  font-family: "Portfolio Display";
+  src: url("./fonts/FjallaOne-Regular.ttf");
+}
+
+body {
+    background: #c8d9ea;
+    color: black;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 1rem;
+    line-height: 1.5;
+    margin: 0;
+}
+
+a:link {
+    color: darkblue;
+}
+a:visited {
+    color: grey;
+}
+a:hover {
+    color: blue;
+}
+a:active {
+    color: red;
+}
+
+header, main, footer > div {
+    max-width: 85%;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+header {
+    padding-top: 2.5rem;
+    padding-bottom: .5rem;
+}
+
+h1 {
+    font-family: "Portfolio Display", "Arial Black", sans-serif;
+    max-width: 90%;
+    font-size: 6rem;
+    margin: 0 0 .75rem 0;
+    line-height: .8;
+}
+
+header p {
+    font-size: 1rem;
+    max-width: 80%;
+    margin: 0 0 .75rem 0;
+}
+
+#explore {
+    font-family: "Courier New", Courier, monospace;
+    font-size: 1rem;
+    background: black;
+    color: #fafafa;
+    padding: .5rem 1rem;
+    cursor: pointer;
+}
+
+.picker {
+    display: flex;
+    flex-direction: column;
+    margin: .5rem 0 1rem 0;
+}
+#selected {
+    display: flex;
+    justify-content: space-between;
+    padding: .5rem .75rem;
+    margin-top: .5rem;
+    font-family: "Courier New", Courier, monospace;
+    font-size: .6rem;
+    cursor: pointer;
+    background: linear-gradient(100deg, #a7d8f8, #b6b0f4 50%, #c3f2ef);
+}
+#selected:hover {
+    background: #a7d8f8;
+}
+#selected:active {
+    background: #1d3f66;
+    color: #fafafa;
+}
+#project-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: none;
+}
+#project-list li {
+    display: flex;
+}
+#project-list button {
+    flex: 1;
+    display: block;
+    text-align: left;
+    padding: .5rem .75rem;
+    font-family: "Courier New", Courier, monospace;
+    font-size: .8rem;
+    background: #fafafa;
+    color: black;
+    cursor: pointer;
+}
+#project-list button:hover {
+    background: lightblue;
+}
+#project-list button:active {
+    background: #1d3f66;
+    color: #fafafa;
+}
+main h2 {
+    font-family: "Portfolio Display", "Arial Black", sans-serif;
+    font-size: 5rem;
+    margin: 0 0 .5rem 0;
+}
+main hr {
+    border: 1px solid black;
+    margin: 0 0 1rem 0;
+}
+
+.flexRowToHorizontal {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+.flexToGrid {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+    padding: .75rem;
+    border: 1px solid black;
+    background: #fafafa;
+}
+.card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid black;
+    margin-bottom: .5rem;
+    object-fit: contain;
+}
+.card .subtitle {
+    margin: 0;
+    font-size: .6rem;
+    color: #1d3f66;
+}
+.card h3 {
+    font-family: "Portfolio Display", "Arial Black", sans-serif;
+    font-size: 2rem;
+    margin: 0;
+}
+.card p {
+    margin: 0;
+    font-size: 1rem;
+}
+.flexRowToHorizontal .card a {
+    margin-top: auto;
+    padding-top: .5rem;
+    align-self: flex-start;
+    font-size: 1rem;
+}
+.flexToGrid .card {
+    background: #fafafa;
+}
+
+footer {
+    padding: 1rem 0 1rem 0;
+    background: linear-gradient(100deg, #a7d8f8, #b6b0f4 50%, #c3f2ef);
+}
+footer p {
+    font-size: .8rem;
+    margin: 0 0 .75rem 0;
+}
+.flexHorizontal {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: .5rem 1rem;
+    border-top: 1px solid black;
+    padding-top: .75rem;
+}
+.flexHorizontal p {
+    margin: 0;
+    font-size: .6rem;
+}
+
+/* js */
+.card.picked {
+    outline: 3px solid #1f5fd0;
+}
+.card.dim {
+    opacity: .5;
+}
+#project-list.open {
+    display: block;
+}
+#project-list button.active {
+    background: black;
+    color: #fafafa;
+}
+
+@media (min-width: 45em) {
+    .flexRowToHorizontal {
+        flex-direction: row;
+    }
+    .flexToGrid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+}

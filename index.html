@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alice's Portfolio</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <header>
+        <h1 id="top">Alice's Portfolio</h1>
+        <p>Hello! I am Alice Zhang, an undergraduate from NYU with a major in Education Studies and a minor in Web Programming. I enjoy making digital art and coding small interactive games!</p>
+        <button type="button" id="explore">Explore project ↓</button>
+        <section class="picker">
+            <button type="button" id="selected">
+            <span>Selected project</span>
+            <span id="count">[ 00 / 02 ]</span>
+            </button>
+            <ul id="project-list">
+                <li><button type="button">Robotics</button></li>
+                <li><button type="button">Game Design</button></li>
+            </ul>
+        </section>
+
+    </header>
+
+    <main>
+        <h2>Projects</h2>
+        <hr>
+        <div class="flexRowToHorizontal">
+            <div class="card" id="work-1">
+                <img src="images/work1.jpg"
+                    srcset="images/work1.jpg 1x, images/work1_2x.jpg 2x"
+                    width="360" height="240"
+                    alt="A baby sea turtle robot built with cardboard">
+                <p class="subtitle">01 / Individual project</p>
+                <h3>A Phototaxis Crawling Sea Turtle</h3>
+                <p>A light-activated cardboard robot that measures brightness with light sensors on its Circuit Playground Express, finds the brightest direction, and crawls towards the light using servo motors.</p>
+                <a href="work1.html">View →</a>
+            </div>
+
+            <div class="card" id="work-2">
+                <img src="images/work2.jpg"
+                    srcset="images/work2.jpg 1x, images/work2_2x.jpg 2x"
+                    width="360" height="240"
+                    alt="Website with randomly generated crossword puzzle">
+                <p class="subtitle">02 / Individual project</p>
+                <h3>2-Player Crossword Puzzle Game</h3>
+                <p>A two-player collaborative crossword game website that targets the need of English language learners for implicit learning.  The goal is to push explicit processing into the background of immediate conversations and win conditions.</p>
+                <a href="work2.html">View →</a>
+            </div>
+        </div>
+
+        <h2>Skills</h2>
+        <hr>
+        <div class="flexToGrid">
+            <div class="card">
+                <p class="subtitle">01</p>
+                <h3>Programming Languages</h3>
+                <p>Java, CircuitPython</p>
+            </div>
+            <div class="card">
+                <p class="subtitle">02</p>
+                <h3>Web Technologies</h3>
+                <p>HTML, CSS, JavaScript</p>
+            </div>
+            <div class="card">
+                <p class="subtitle">03</p>
+                <h3>Visual Creation</h3>
+                <p>Photoshop, Marmoset Hexels, Live2D Cubism</p>
+            </div>
+            <div class="card">
+                <p class="subtitle">04</p>
+                <h3>Languages</h3>
+                <p>Mandarin, English, Japanese</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div>
+            <p>Thank you for visiting my page!</p>
+                <div class="flexHorizontal">
+                    <p><a href="#top">Alice's Portfolio ↑</a></p>
+                    <p>yz9680@nyu.edu</p>
+                </div>
+        </div>
+    </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
